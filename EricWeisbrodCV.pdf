@@ -894,17 +894,17 @@ stream
    </dc:language>
    <dc:date>
     <rdf:Seq>
-     <rdf:li>2026-12-02T17:01:56Z</rdf:li>
+     <rdf:li>2026-12-02T19:06:00Z</rdf:li>
     </rdf:Seq>
    </dc:date>
    <dc:format>application/pdf</dc:format>
    <dc:source>main.tex</dc:source>
    <xmp:CreatorTool>LaTeX with hyperref</xmp:CreatorTool>
-   <xmp:CreateDate>2026-12-02T17:01:56Z</xmp:CreateDate>
-   <xmp:ModifyDate>2026-12-02T17:01:56Z</xmp:ModifyDate>
-   <xmp:MetadataDate>2026-12-02T17:01:56Z</xmp:MetadataDate>
+   <xmp:CreateDate>2026-12-02T19:06:00Z</xmp:CreateDate>
+   <xmp:ModifyDate>2026-12-02T19:06:00Z</xmp:ModifyDate>
+   <xmp:MetadataDate>2026-12-02T19:06:00Z</xmp:MetadataDate>
    <xmpMM:DocumentID>uuid:fad58de7-3664-495d-8b46-50cfefac2fcd</xmpMM:DocumentID>
-   <xmpMM:InstanceID>uuid:9c1deff2-1b71-4928-846d-c9788ef5a4d3</xmpMM:InstanceID>
+   <xmpMM:InstanceID>uuid:84869dab-4520-4b2c-894f-ad3d055036e8</xmpMM:InstanceID>
    <prism:complianceProfile>three</prism:complianceProfile>
    <prism:pageCount>4</prism:pageCount>
   </rdf:Description>
@@ -925,7 +925,7 @@ endstream
 endobj
 73 0 obj
 <<
-/Length 4970      
+/Length 4526      
 >>
 stream
 /opacity1 gs
@@ -941,14 +941,14 @@ q
 []0 d 0 J 0.283 w 0 0 m 468 0 l S
 Q
 BT
-/F37 10.9091 Tf 72 718.666 Td [(Editorial)-331(Board,)]TJ/F42 10.9091 Tf 80.756 0 Td [(Contemp)51(or)50(ary)-355(A)51(c)51(c)50(ountin)1(g)-356(R)51(ese)51(ar)51(ch)]TJ/F37 10.9091 Tf -80.756 -14.904 Td [(A)28(d-ho)-28(c)-384(Review)28(er,)]TJ/F42 10.9091 Tf 88.524 0 Td [(Journal)-403(of)-404(A)51(c)51(c)50(ounting)-403(R)51(ese)50(ar)51(ch)]TJ/F37 10.9091 Tf 150.995 0 Td [(,)]TJ/F42 10.9091 Tf 7.352 0 Td [(The)-403(A)50(c)51(c)51(ounting)-404(R)51(eview)]TJ/F37 10.9091 Tf 111.59 0 Td [(,)]TJ/F42 10.9091 Tf 7.351 0 Td [(R)51(eview)-404(of)-403(A)50(c)51(c)51(ounting)]TJ -365.812 -14.905 Td [(Studies)]TJ/F37 10.9091 Tf 33.747 0 Td [(,)]TJ/F42 10.9091 Tf 6.473 0 Td [(Contemp)51(or)51(ary)-339(A)51(c)50(c)51(ounting)-338(R)51(ese)50(ar)51(ch)]TJ/F37 10.9091 Tf 167.01 0 Td [(,)]TJ/F42 10.9091 Tf 6.473 0 Td [(Management)-338(Scienc)51(e)]TJ/F37 10.9091 Tf 98.859 0 Td [(,)]TJ/F42 10.9091 Tf 6.473 0 Td [(Journal)-338(of)-339(Fina)1(ncial)-339(R)51(ep)51(orting)]TJ/F37 10.9091 Tf 145.95 0 Td [(,)]TJ/F42 10.9091 Tf -464.985 -14.904 Td [(Journal)-307(of)-307(A)50(c)51(c)51(ounting)-307(&)-308(Public)-307(Policy)]TJ/F37 10.9091 Tf 180.006 0 Td [(,)]TJ/F42 10.9091 Tf 6.177 0 Td [(British)-307(A)50(c)51(c)51(ounting)-307(R)50(eview)]TJ/F37 10.9091 Tf 123.611 0 Td [(,)]TJ/F42 10.9091 Tf 6.177 0 Td [(Journal)-307(of)-307(F)76(or)50(ensic)-307(&)-307(Investiga-)]TJ -315.971 -14.904 Td [(tive)-355(A)51(c)50(c)51(ounting)]TJ/F37 10.9091 Tf 0 -14.904 Td [(Review)28(er,)-332(AAA)-331(F)110(ARS)-331(Mid-Y)82(e)1(ar)-332(Meeting)]TJ 0 -14.904 Td [(Review)28(er,)-332(Confer)1(ence)-332(for)-331(Financial)-332(Econo)1(mics)-332(and)-331(A)27(ccoun)28(ting)]TJ 0 -14.905 Td [(Review)28(er,)-332(Ha)28(w)28(aii)-332(A)28(ccoun)28(ting)-332(Researc)28(h)-332(Conf)1(erence)]TJ 0 -14.904 Td [(Review)28(er,)-332(AAA)-331(Auditing)-332(S)1(ection)-332(Mid-Y)83(ear)-331(Meeting)]TJ 0 -14.904 Td [(F)110(ARS)-331(Men)27(t)1(oring)-332(Committee,)-331(Chair)-331(2027;)-332(Mem)28(b)-28(er)-331(2025-26)]TJ 0 -14.904 Td [(KU)-332(Uni)1(v)27(ersit)28(y)-332(Sen)1(ate)-332(Libraries)-331(Committee,)-331(Chair)-332(2026-27;)-331(Vice)-331(Chair)-332(2025-26;)-331(Mem)28(b)-28(er)-331(2024-25)]TJ 0 -14.904 Td [(AAA)-257(Distin)1(guished)-257(Con)28(tribution)-257(to)-256(A)27(cc)1(oun)27(ting)-256(A)83(w)27(ard)-256(Committee,)-272(Chair)-256(2026-27;)-282(Mem)28(b)-28(e)1(r)-257(2024-26)]TJ 0 -14.904 Td [(A)83(T)83(A)-332(Midy)28(ear)-332(Meetin)1(g)-332(Planning)-331(Committee,)-332(2)1(025)-332(-)-331(2027)]TJ 0 -14.905 Td [(AAA)-332(Do)-27(ctoral)-331(Consortium)-332(Planning)-331(Committee,)-331(2024)-332(-)-331(Presen)28(t)]TJ 0 -14.904 Td [(KU)-332(Sc)28(ho)-27(ol)-332(of)-331(Business)-332(Researc)28(h)-331(D)-1(a)1(tabase)-332(Committee,)-331(2020)-331(-)-332(Presen)28(t)]TJ 0 -14.904 Td [(F)110(ARS)-331(In)27(t)1(egrating)-332(Researc)28(h)-331(and)-332(Practice)-331(Committee,)-331(2025)-332(-)-331(2026)]TJ 0 -14.904 Td [(KU)-332(Sc)28(ho)-27(ol)-332(of)-331(Business)-332(Mabry)-331(A)83(w)27(ard)-331(Committee,)-331(2026)]TJ 0 -14.904 Td [(Mem)28(b)-28(er,)-331(EAA)-332(Scien)28(ti\034c)-332(Comm)1(ittee,)-332(2016,)-331(2017,)-332(2)1(024)]TJ 0 -14.905 Td [(AAA)-332(F)111(ARS)-332(Best)-331(Dissertation)-331(A)82(w)28(ard)-331(Committee,)-332(2022)]TJ 0 -14.904 Td [(T)83(rac)28(k)-332(Chair,)-331(F)110(ARS)-331(AAA)-332(Ann)28(ual)-332(Meeting,)-331(2021)]TJ 0 -14.904 Td [(Mem)28(b)-28(er,)-331(Miami)-332(Business)-331(Sc)28(ho)-28(ol)-331(R)-1(e)1(searc)27(h)-331(Database)-332(A)28(dvisory)-331(Committee,)-331(2017)-332(-)-331(2020)]TJ 0 -14.904 Td [(Mem)28(b)-28(er,)-331(Miami)-332(Business)-331(Sc)28(ho)-28(ol)-331(Undergraduate)-332(A)28(cademic)-331(In)27(tegr)1(it)27(y)-331(T)83(askforce,)-332(2014)-331(-)-332(2016)]TJ 0 -14.904 Td [(A)83(T)83(A)-332(New)-331(F)82(acul)1(t)27(y)-331(Concerns)-332(Commit)1(tee,)-332(2013)]TJ 0 -14.905 Td [(Guest)-331(Lecturer,)-332(T)83(w)28(o)-332(W)83(eek)-331(SAS/ST)83(A)82(T)83(A)-331(PhD)-332(Programming)-331(Bo)-28(otcamp,)-331(2010,)-331(2011)]TJ 0 -14.904 Td [(F)83(ounder)-332(an)1(d)-332(Organizer,)-331(ASU)-332(Financia)1(l)-332(A)28(ccoun)27(tin)1(g)-332(Reading)-331(Group,)-332(2010-20)1(11)]TJ/F64 10.9091 Tf 0 -45.069 Td [(Pr)58(ofessional)-410(Exp)58(erienc)58(e)]TJ
+/F37 10.9091 Tf 72 718.666 Td [(Editorial)-331(Board,)]TJ/F42 10.9091 Tf 80.756 0 Td [(Contemp)51(or)50(ary)-355(A)51(c)51(c)50(ountin)1(g)-356(R)51(ese)51(ar)51(ch)]TJ/F37 10.9091 Tf -80.756 -14.904 Td [(A)28(d-ho)-28(c)-384(Review)28(er,)]TJ/F42 10.9091 Tf 88.524 0 Td [(Journal)-403(of)-404(A)51(c)51(c)50(ounting)-403(R)51(ese)50(ar)51(ch)]TJ/F37 10.9091 Tf 150.995 0 Td [(,)]TJ/F42 10.9091 Tf 7.352 0 Td [(The)-403(A)50(c)51(c)51(ounting)-404(R)51(eview)]TJ/F37 10.9091 Tf 111.59 0 Td [(,)]TJ/F42 10.9091 Tf 7.351 0 Td [(R)51(eview)-404(of)-403(A)50(c)51(c)51(ounting)]TJ -365.812 -14.905 Td [(Studies)]TJ/F37 10.9091 Tf 33.747 0 Td [(,)]TJ/F42 10.9091 Tf 6.473 0 Td [(Contemp)51(or)51(ary)-339(A)51(c)50(c)51(ounting)-338(R)51(ese)50(ar)51(ch)]TJ/F37 10.9091 Tf 167.01 0 Td [(,)]TJ/F42 10.9091 Tf 6.473 0 Td [(Management)-338(Scienc)51(e)]TJ/F37 10.9091 Tf 98.859 0 Td [(,)]TJ/F42 10.9091 Tf 6.473 0 Td [(Journal)-338(of)-339(Fina)1(ncial)-339(R)51(ep)51(orting)]TJ/F37 10.9091 Tf 145.95 0 Td [(,)]TJ/F42 10.9091 Tf -464.985 -14.904 Td [(Journal)-307(of)-307(A)50(c)51(c)51(ounting)-307(&)-308(Public)-307(Policy)]TJ/F37 10.9091 Tf 180.006 0 Td [(,)]TJ/F42 10.9091 Tf 6.177 0 Td [(British)-307(A)50(c)51(c)51(ounting)-307(R)50(eview)]TJ/F37 10.9091 Tf 123.611 0 Td [(,)]TJ/F42 10.9091 Tf 6.177 0 Td [(Journal)-307(of)-307(F)76(or)50(ensic)-307(&)-307(Investiga-)]TJ -315.971 -14.904 Td [(tive)-355(A)51(c)50(c)51(ounting)]TJ/F37 10.9091 Tf 0 -14.904 Td [(F)110(ARS)-331(Men)27(t)1(oring)-332(Committee,)-331(Chair)-331(2027;)-332(Mem)28(b)-28(er)-331(2025-26)]TJ 0 -14.904 Td [(KU)-332(Uni)1(v)27(ersit)28(y)-332(Sen)1(ate)-332(Libraries)-331(Committee,)-331(Chair)-332(2026-27;)-331(Vice)-331(Chair)-332(2025-26;)-331(Mem)28(b)-28(er)-331(2024-25)]TJ 0 -14.905 Td [(AAA)-332(Dist)1(inguished)-332(Con)28(tribution)-331(A)83(w)27(ard)-331(Committee,)-331(Chair)-332(2026-27;)-331(Mem)28(b)-28(er)-331(2024-26)]TJ 0 -14.904 Td [(A)83(T)83(A)-332(Midy)28(ear)-332(Meetin)1(g)-332(Planning)-331(Committee,)-332(2)1(025)-332(-)-331(2027)]TJ 0 -14.904 Td [(AAA)-332(Delo)1(itte)-332(Do)-27(ctoral)-332(Consortiu)1(m)-332(Planning)-331(Committee,)-332(20)1(24)-332(-)-331(P)-1(r)1(esen)27(t)]TJ 0 -14.904 Td [(KU)-332(Sc)28(ho)-27(ol)-332(of)-331(Business)-332(Researc)28(h)-331(D)-1(a)1(tabase)-332(Committee,)-331(2020)-331(-)-332(Presen)28(t)]TJ 0 -14.904 Td [(F)110(ARS)-331(In)27(t)1(egrating)-332(Researc)28(h)-331(and)-332(Practice)-331(Committee,)-331(2025)-332(-)-331(2026)]TJ 0 -14.904 Td [(KU)-332(Sc)28(ho)-27(ol)-332(of)-331(Business)-332(Mabry)-331(A)83(w)27(ard)-331(Committee,)-331(2026)]TJ 0 -14.905 Td [(Mem)28(b)-28(er,)-331(EAA)-332(Scien)28(ti\034c)-332(Comm)1(ittee,)-332(2016,)-331(2017,)-332(2)1(024)]TJ 0 -14.904 Td [(AAA)-332(F)111(ARS)-332(Best)-331(Dissertation)-331(A)82(w)28(ard)-331(Committee,)-332(2022)]TJ 0 -14.904 Td [(T)83(rac)28(k)-332(Chair,)-331(F)110(ARS)-331(AAA)-332(Ann)28(ual)-332(Meeting,)-331(2021)]TJ 0 -14.904 Td [(Mem)28(b)-28(er,)-331(Miami)-332(Business)-331(Sc)28(ho)-28(ol)-331(R)-1(e)1(searc)27(h)-331(Database)-332(A)28(dvisory)-331(Committee,)-331(2017)-332(-)-331(2020)]TJ 0 -14.904 Td [(Mem)28(b)-28(er,)-331(Miami)-332(Business)-331(Sc)28(ho)-28(ol)-331(Undergraduate)-332(A)28(cademic)-331(In)27(tegr)1(it)27(y)-331(T)83(askforce,)-332(2014)-331(-)-332(2016)]TJ 0 -14.905 Td [(A)83(T)83(A)-332(New)-331(F)82(acul)1(t)27(y)-331(Concerns)-332(Commit)1(tee,)-332(2013)]TJ 0 -14.904 Td [(Guest)-331(Lecturer,)-332(T)83(w)28(o)-332(W)83(eek)-331(SAS/ST)83(A)82(T)83(A)-331(PhD)-332(Programming)-331(Bo)-28(otcamp,)-331(2010,)-331(2011)]TJ 0 -14.904 Td [(F)83(ounder)-332(an)1(d)-332(Organizer,)-331(ASU)-332(Financia)1(l)-332(A)28(ccoun)27(tin)1(g)-332(Reading)-331(Group,)-332(2010-20)1(11)]TJ/F64 10.9091 Tf 0 -45.07 Td [(Pr)58(ofessional)-410(Exp)58(erienc)58(e)]TJ
 ET
 q
-1 0 0 1 72 312.755 cm
+1 0 0 1 72 372.372 cm
 []0 d 0 J 0.283 w 0 0 m 468 0 l S
 Q
 BT
-/F63 10.9091 Tf 77.978 293.857 Td [(Cornerstone)-381(Researc)32(h)]TJ/F37 10.9091 Tf 376.836 0 Td [(Los)-332(An)1(geles,)-332(CA)]TJ -376.836 -14.904 Td [(Analyst,)-331(2005)-332(-)-331(2007)]TJ/F63 10.9091 Tf 0 -29.304 Td [(Certi\034ed)-381(Public)-381(A)32(ccoun)32(tan)32(t)]TJ/F37 10.9091 Tf 0 -14.904 Td [(California,)-331(2008)-332(-)-331(Presen)28(t)-332(\050Inactiv)28(e\051)]TJ
+/F63 10.9091 Tf 77.978 353.474 Td [(Cornerstone)-381(Researc)32(h)]TJ/F37 10.9091 Tf 376.836 0 Td [(Los)-332(An)1(geles,)-332(CA)]TJ -376.836 -14.904 Td [(Analyst,)-331(2005)-332(-)-331(2007)]TJ/F63 10.9091 Tf 0 -29.304 Td [(Certi\034ed)-381(Public)-381(A)32(ccoun)32(tan)32(t)]TJ/F37 10.9091 Tf 0 -14.905 Td [(California,)-331(2008)-332(-)-331(Presen)28(t)-332(\050Inactiv)28(e\051)]TJ
 ET
 /Artifact BMC
 0 g 0 G
@@ -982,7 +982,7 @@ endobj
 endobj
 76 0 obj
 <<
-/D [72 0 R /XYZ 72 330.8 null]
+/D [72 0 R /XYZ 72 390.416 null]
 >>
 endobj
 71 0 obj
@@ -3312,7 +3312,7 @@ endobj
 endobj
 117 0 obj
 <<
-/Producer (pdftex-1.40.26)/Creator <FEFF004C006100540065005800200077006900740068002000680079007000650072007200650066>/CreationDate (D:20261202170156Z)/ModDate (D:20261202170156Z)
+/Producer (pdftex-1.40.26)/Creator <FEFF004C006100540065005800200077006900740068002000680079007000650072007200650066>/CreationDate (D:20261202190600Z)/ModDate (D:20261202190600Z)
 /Trapped /False
 /PTEX.Fullbanner (This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) kpathsea version 6.4.0)
 >>
@@ -3320,7 +3320,7 @@ endobj
 xref
 0 118
 0000000002 65535 f 
-0000051944 00000 n 
+0000051502 00000 n 
 0000000003 00000 f 
 0000000004 00000 f 
 0000000006 00000 f 
@@ -3341,12 +3341,12 @@ xref
 0000000015 00000 n 
 0000012313 00000 n 
 0000012363 00000 n 
-0000232385 00000 n 
-0000239192 00000 n 
-0000234654 00000 n 
-0000236923 00000 n 
+0000231943 00000 n 
+0000238750 00000 n 
+0000234212 00000 n 
+0000236481 00000 n 
 0000012417 00000 n 
-0000227847 00000 n 
+0000227405 00000 n 
 0000012471 00000 n 
 0000012525 00000 n 
 0000012579 00000 n 
@@ -3359,7 +3359,7 @@ xref
 0000011150 00000 n 
 0000012795 00000 n 
 0000011935 00000 n 
-0000243449 00000 n 
+0000243007 00000 n 
 0000021075 00000 n 
 0000021261 00000 n 
 0000022022 00000 n 
@@ -3371,7 +3371,7 @@ xref
 0000024707 00000 n 
 0000024762 00000 n 
 0000021642 00000 n 
-0000243269 00000 n 
+0000242827 00000 n 
 0000024817 00000 n 
 0000022456 00000 n 
 0000022891 00000 n 
@@ -3379,9 +3379,9 @@ xref
 0000023777 00000 n 
 0000024927 00000 n 
 0000024982 00000 n 
-0000241461 00000 n 
+0000241019 00000 n 
 0000025037 00000 n 
-0000230116 00000 n 
+0000229674 00000 n 
 0000034599 00000 n 
 0000034265 00000 n 
 0000025240 00000 n 
@@ -3390,58 +3390,58 @@ xref
 0000034489 00000 n 
 0000034544 00000 n 
 0000034723 00000 n 
-0000051820 00000 n 
-0000051538 00000 n 
+0000051378 00000 n 
+0000051094 00000 n 
 0000046509 00000 n 
-0000051656 00000 n 
-0000051712 00000 n 
-0000051767 00000 n 
-0000225301 00000 n 
-0000051991 00000 n 
-0000052541 00000 n 
-0000225693 00000 n 
-0000053015 00000 n 
-0000053039 00000 n 
-0000053537 00000 n 
-0000053978 00000 n 
-0000055291 00000 n 
-0000056460 00000 n 
-0000056893 00000 n 
-0000091192 00000 n 
-0000091521 00000 n 
-0000115165 00000 n 
-0000115474 00000 n 
-0000124318 00000 n 
-0000124560 00000 n 
-0000153474 00000 n 
-0000153993 00000 n 
-0000170259 00000 n 
-0000170515 00000 n 
-0000199267 00000 n 
-0000199618 00000 n 
-0000225052 00000 n 
-0000225757 00000 n 
-0000228026 00000 n 
-0000230295 00000 n 
-0000232564 00000 n 
-0000234833 00000 n 
-0000237102 00000 n 
-0000239371 00000 n 
-0000241641 00000 n 
-0000243528 00000 n 
-0000243690 00000 n 
-0000243846 00000 n 
-0000244024 00000 n 
-0000244212 00000 n 
-0000244300 00000 n 
-0000244406 00000 n 
-0000244444 00000 n 
-0000244616 00000 n 
+0000051212 00000 n 
+0000051268 00000 n 
+0000051323 00000 n 
+0000224859 00000 n 
+0000051549 00000 n 
+0000052099 00000 n 
+0000225251 00000 n 
+0000052573 00000 n 
+0000052597 00000 n 
+0000053095 00000 n 
+0000053536 00000 n 
+0000054849 00000 n 
+0000056018 00000 n 
+0000056451 00000 n 
+0000090750 00000 n 
+0000091079 00000 n 
+0000114723 00000 n 
+0000115032 00000 n 
+0000123876 00000 n 
+0000124118 00000 n 
+0000153032 00000 n 
+0000153551 00000 n 
+0000169817 00000 n 
+0000170073 00000 n 
+0000198825 00000 n 
+0000199176 00000 n 
+0000224610 00000 n 
+0000225315 00000 n 
+0000227584 00000 n 
+0000229853 00000 n 
+0000232122 00000 n 
+0000234391 00000 n 
+0000236660 00000 n 
+0000238929 00000 n 
+0000241199 00000 n 
+0000243086 00000 n 
+0000243248 00000 n 
+0000243404 00000 n 
+0000243582 00000 n 
+0000243770 00000 n 
+0000243858 00000 n 
+0000243964 00000 n 
+0000244002 00000 n 
+0000244174 00000 n 
 trailer
 << /Size 118
 /Root 116 0 R
 /Info 117 0 R
-/ID [<E2DCB12AEB5A43F1C65C1D879E9597AE> <E2DCB12AEB5A43F1C65C1D879E9597AE>] >>
+/ID [<61FAA0813EDB5373455453FA99CA4509> <61FAA0813EDB5373455453FA99CA4509>] >>
 startxref
-244940
+244498
 %%EOF
